@@ -1,8 +1,8 @@
 class Bast < Formula
   desc "Browse SSH hosts, manage keys, and connect from the terminal"
   homepage "https://bast.sh"
-  url "https://github.com/ellipse-software/bast/archive/refs/tags/v0.12.1.tar.gz"
-  sha256 "def81788dc9f372eda91c213a4dc0f1a6f301817b6c759c3eb28cfbf4e8250a4"
+  url "https://github.com/ellipse-software/bast/archive/refs/tags/v0.12.2.tar.gz"
+  sha256 "2fe2bfe1caf9956bb3ac8ac40ffa308fe916e32ef57bce9050109643a7a8c82f"
   license "MIT"
   head "https://github.com/ellipse-software/bast.git", branch: "master"
 
